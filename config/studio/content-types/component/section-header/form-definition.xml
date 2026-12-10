@@ -249,4 +249,10 @@
       </section>
    </sections>
    <datasources/>
+   <previewable>false</previewable>
+   <paths>
+      <includes>
+         <pattern>^/site/components/section-headers/.*</pattern>
+      </includes>
+   </paths>
 </form>

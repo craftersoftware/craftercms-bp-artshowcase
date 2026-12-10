@@ -337,4 +337,10 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>false</previewable>
+   <paths>
+      <includes>
+         <pattern>^/site/components/services/.*</pattern>
+      </includes>
+   </paths>
 </form>
