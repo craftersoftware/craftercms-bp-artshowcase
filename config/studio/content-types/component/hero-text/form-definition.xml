@@ -134,7 +134,6 @@
    </sections>
    <datasources/>
    <previewable>false</previewable>
-   <noThumbnail>true</noThumbnail>
    <paths>
       <excludes>
          <pattern>^/site/website/.*</pattern>

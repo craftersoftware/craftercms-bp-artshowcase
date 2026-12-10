@@ -433,7 +433,6 @@
       </datasource>
    </datasources>
    <previewable>true</previewable>
-   <noThumbnail>true</noThumbnail>
    <paths>
       <excludes>
          <pattern>^/.*</pattern>

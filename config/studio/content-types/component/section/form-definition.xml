@@ -302,7 +302,6 @@
       </datasource>
    </datasources>
    <previewable>false</previewable>
-   <noThumbnail>true</noThumbnail>
    <paths>
       <includes>
          <pattern>^/site/components/sections/.*</pattern>
